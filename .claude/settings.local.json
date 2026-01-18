@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_pubmed_PubMed__search_articles",
+      "mcp__plugin_pubmed_PubMed__get_article_metadata",
+      "Bash(docker compose ps:*)",
+      "Bash(tree -L 3:*)",
+      "Bash(ls:*)",
+      "Bash(docker ps:*)",
+      "Bash(curl:*)",
+      "Bash(sudo dpkg:*)",
+      "Bash(cloudflared:*)",
+      "Bash(pgrep:*)",
+      "WebSearch"
+    ]
+  }
+}
